@@ -1,0 +1,33 @@
+Kernel.org developer map
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+About
+~~~~~
+The map is realized with leafletsjs [0] and uses Openstreetmap [1] to draw
+the map. Each kernel.org account holder may put a place mark in case she or
+he wants to show the world (yes, this data is _public_) where the individual
+is available for key signing and/or beering.
+Debian provides a similar service for its developers. The data, that can be
+accessed publicly is anonymized: there is name attached to it and the full
+coordinate is shorten to two digits after the comma. Keep that in mind before
+you enter your full name + coordinates and people hunt you down and demand
+that you immediately fix their computer.
+
+How to get on the map?
+~~~~~~~~~~~~~~~~~~~~~~
+Find out your coordinates (latitude and longitude). Nominatim [3] can help
+with this but there are also other tools for it.
+
+You can verify the coordinates via
+	http://www.openstreetmap.org/?&mlat=$LAT&mlon=$LONG
+and a red marker should pop up and the requested position.
+
+Once your have your coordinates, you need to push this information into
+the repository [2]. Create a json file name USER.json where USER is your
+k.o account name. There is a sample.json file which you can copy and fill
+out.
+
+[0] http://leafletjs.com/
+[1] http://www.openstreetmap.org/
+[2] X
+[3] http://nominatim.openstreetmap.org/
