@@ -1,33 +1,45 @@
-Kernel.org developer map
-~~~~~~~~~~~~~~~~~~~~~~~~
+Kernel.org keysigning map
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 About
 ~~~~~
-The map is realized with leafletsjs [0] and uses Openstreetmap [1] to draw
-the map. Each kernel.org account holder may put a place mark in case she or
-he wants to show the world (yes, this data is _public_) where the individual
-is available for key signing and/or beering.
-Debian provides a similar service for its developers. The data, that can be
-accessed publicly is anonymized: there is name attached to it and the full
-coordinate is shorten to two digits after the comma. Keep that in mind before
-you enter your full name + coordinates and people hunt you down and demand
-that you immediately fix their computer.
+The project is realized with leafletsjs [0] and uses Openstreetmap [1] to
+render the map. Each kernel.org account holder may put a place mark to show the
+world where they might be available for a keysigning.
+
+Privacy
+~~~~~~~
+The source repository is public, so when you pick coordinates, PLEASE be
+mindful of your privacy. The last thing you want is someone knocking on your
+door demanding that you fix their computers. It is recommended that you only
+list the city centres in the source YAML files, unless you really like
+uninvited visitors.
 
 How to get on the map?
 ~~~~~~~~~~~~~~~~~~~~~~
-Find out your coordinates (latitude and longitude). Nominatim [3] can help
-with this but there are also other tools for it.
+Find out your coordinates (latitude,longitude). Nominatim can help with this:
 
-You can verify the coordinates via
-	http://www.openstreetmap.org/?&mlat=$LAT&mlon=$LONG
-and a red marker should pop up and the requested position.
+  - http://nominatim.openstreetmap.org/
 
-Once your have your coordinates, you need to push this information into
-the repository [2]. Create a json file name USER.json where USER is your
-k.o account name. There is a sample.json file which you can copy and fill
-out.
+Search for your City name, then click "Details" and copy-paste "Centre Point"
+coordinates as shown on the results page. If you obtain the coordinates via
+some other means, make sure they are in the 'latitude,longitude' order expected
+by the script.
+
+Once your have your coordinates, create a new file in users/[username].yaml
+where [username] is your kernel.org account name. See other examples already
+there, and also a commented "sample.yaml" in toplevel directory. You can list
+multiple locations and specify in the description the frequency at which you
+may be found at each one.
+
+You may then preview the results by running:
+
+  ./yaml-to-kml.py -f users/[username].yaml -o www/developers.kml
+  firefox www/index.html
+
+If all looks good, you need to push this information back into the kernel.org
+repository.  Once we have collected enough initial data, we will integrate the
+map into the main kernel.org website.
 
 [0] http://leafletjs.com/
 [1] http://www.openstreetmap.org/
-[2] X
-[3] http://nominatim.openstreetmap.org/

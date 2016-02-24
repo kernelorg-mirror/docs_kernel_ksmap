@@ -1,0 +1,121 @@
+#!/usr/bin/env python
+
+import os
+import sys
+import glob
+import yaml
+import argparse
+import codecs
+import datetime
+import hashlib
+from fcntl import lockf, LOCK_EX, LOCK_NB
+
+from lxml.etree import Element, SubElement, Comment, tostring, CDATA
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter
+    )
+    parser.add_argument('-f', dest='filepattern', action='store', required=True,
+                        default='users/*.yaml',
+                        help='Pattern of YAML files to process')
+    parser.add_argument('-o', dest='outfile', action='store', required=True,
+                        default='www/developers.kml',
+                        help='Where to output the resulting KML file')
+    parser.add_argument('-d', dest='dryrun', action='store_true',
+                        help='Do not write anything, just do a dry run')
+
+    args = parser.parse_args()
+
+    el_kml = Element('kml')
+    el_kml.append(Comment('Generated on %s' % datetime.datetime.today().strftime('%F %T')))
+    el_doc = SubElement(el_kml, 'Document')
+
+    el_fol = SubElement(el_doc, 'Folder')
+
+    # Lock before scanning the directory, unlock on exit
+    lockfile = os.path.join(os.path.dirname(args.outfile),
+                            '.%s.lock' % os.path.basename(args.outfile))
+    lockh = open(lockfile, 'w')
+    try:
+        lockf(lockh, LOCK_EX | LOCK_NB)
+    except IOError:
+        print('Could not create exclusive lock, assuming another process is running.')
+        sys.exit(0)
+
+    for filename in glob.glob(args.filepattern):
+        with open(filename) as data_file:    
+            try:
+                ydata = yaml.load(data_file)
+            except yaml.ParserError as ex:
+                print('Error parsing yaml in %s' % filename)
+                print(ex)
+                continue
+
+            if 'name' not in ydata.keys() or 'email' not in ydata.keys():
+                print('No name or email found in %s' % filename)
+                continue
+
+            if 'locations' not in ydata.keys() or len(ydata['locations']) < 1:
+                print('No locations found in %s' % filename)
+                continue
+
+            for place in ydata['locations'].keys():
+                location = ydata['locations'][place]
+                # Find coords and make sure they are sane
+                if 'latlong' not in location.keys():
+                    print('No coordinates for location "%s" in file %s' % (place, filename))
+                    continue
+
+                latlong = location['latlong'].split(',')
+
+                try:
+                    if len(latlong) < 2:
+                        raise ValueError('Missing comma')
+
+                    # For privacy reasons, we always round to the last 2 digits only
+                    lat = round(float(latlong[0].strip()), 2)
+                    lon = round(float(latlong[1].strip()), 2)
+
+                    # Bizarrely, KML wants longitude first
+                    coords = '%.2f,%.2f' % (lon, lat)
+
+                except ValueError:
+                    print('Invalid coordinates for location "%s" in file %s' % (place, filename))
+                    continue
+
+                el_placemark = SubElement(el_fol, 'Placemark')
+                el_name = SubElement(el_placemark, 'name')
+                el_name.text = ydata['name']
+
+                el_point = SubElement(el_placemark, 'Point')
+                el_coordinates = SubElement(el_point, 'coordinates')
+                el_coordinates.text = coords
+
+                desc = []
+
+                libavhash = hashlib.md5(ydata['email'].strip().lower()).hexdigest()
+
+                desc.append(
+                    '<img style="float:right;margin:0 0 3pt 3pt;border: 1px solid black" '
+                    'src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>'
+                    '<b>Contact:</b> <a href="mailto:%s">%s</a>' % (libavhash, ydata['email'], ydata['email']))
+
+                if 'key' in ydata.keys():
+                    desc.append('<b>Key stats:</b> <a href="http://pgp.cs.uu.nl/stats/%s.html">%s</a>'
+                                % (ydata['key'], ydata['key']))
+
+                if 'description' in location.keys():
+                    desc.append('<br/>' + location['description'].strip())
+
+                el_description = SubElement(el_placemark, 'description')
+                el_description.text = CDATA('<br/>'.join(desc))
+
+    kml_data = tostring(el_kml, pretty_print=True)
+
+    if args.dryrun:
+        print(kml_data)
+        sys.exit(0)
+
+    with codecs.open(args.outfile, 'w', 'utf-8') as tfile:
+        tfile.write(kml_data)
