@@ -44,7 +44,7 @@ if __name__ == '__main__':
         sys.exit(0)
 
     for filename in glob.glob(args.filepattern):
-        with open(filename) as data_file:    
+        with open(filename) as data_file:
             try:
                 ydata = yaml.load(data_file)
             except yaml.ParserError as ex:
@@ -92,24 +92,28 @@ if __name__ == '__main__':
                 el_coordinates = SubElement(el_point, 'coordinates')
                 el_coordinates.text = coords
 
-                desc = []
-
                 libavhash = hashlib.md5(ydata['email'].strip().lower()).hexdigest()
 
-                desc.append(
-                    '<img style="float:right;margin:0 0 3pt 3pt;border:1px solid black;width:64;height:64" '
-                    'src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>'
-                    '<b>Contact:</b> <a href="mailto:%s">%s</a>' % (libavhash, ydata['email'], ydata['email']))
+                desc = '''
+                    <div style="min-width: 250pt">
+                    <img style="float:left;margin:0 3pt 5pt 0;border:1px solid black;width:64;height:64"
+                    src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>
+                    <p><b>Contact:</b>&nbsp;<a href="mailto:%s">%s</a>
+                    ''' % (libavhash, ydata['email'], ydata['email'])
 
                 if 'key' in ydata.keys():
-                    desc.append('<b>Key stats:</b> <a href="http://pgp.cs.uu.nl/stats/%s.html">%s</a>'
-                                % (ydata['key'], ydata['key']))
+                    desc += '''<br/>
+                    <b>Key stats:</b>&nbsp;<a href="http://pgp.cs.uu.nl/stats/%s.html">%s</a>
+                    ''' % (ydata['key'], ydata['key'])
+                desc += '</p><p style="clear:both">'
 
                 if 'description' in location.keys():
-                    desc.append('<br/>' + location['description'].strip())
+                    desc += location['description'].strip()
+
+                desc += '</p></div>'
 
                 el_description = SubElement(el_placemark, 'description')
-                el_description.text = CDATA('<br/>'.join(desc))
+                el_description.text = CDATA(desc)
 
     kml_data = tostring(el_kml, pretty_print=True)
 
