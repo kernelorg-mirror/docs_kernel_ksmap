@@ -97,7 +97,7 @@ if __name__ == '__main__':
                 libavhash = hashlib.md5(ydata['email'].strip().lower()).hexdigest()
 
                 desc.append(
-                    '<img style="float:right;margin:0 0 3pt 3pt;border: 1px solid black" '
+                    '<img style="float:right;margin:0 0 3pt 3pt;border:1px solid black;width:64;height:64" '
                     'src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>'
                     '<b>Contact:</b> <a href="mailto:%s">%s</a>' % (libavhash, ydata['email'], ydata['email']))
 
