@@ -1,0 +1,14 @@
+name: 'Krzysztof Kozlowski'
+email: 'krzk@kernel.org'
+key: '3B41629B'
+
+locations:
+    # The names of the cities are purely for your reference.
+    'Seoul, Korea':
+        latlong: '37.4979425,127.0275284'
+        description: My current permanent place of residence.
+
+    'Warsaw, Poland':
+        latlong: '52.2307913,21.0107418'
+        description: My hometown which I visit occasionally.
+
