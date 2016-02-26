@@ -1,7 +1,19 @@
-email: mmind@kernel.org
+email: heiko@sntech.de
 key: 9A5F5BBC
 locations:
-  Madrid, Spain:
-    description: ''
+  'Dresden, Germany':
+    description: >
+        My hometown. Always nice to get out for a bit, so no
+        problem to meet somewhere in the city.
+    latlong: 51.08467,13.72778
+  'Lochem, The Netherlands':
+    description: >
+        Visiting here very often but don't know of a nice spot
+        to meet, except somewhere near the marketplace.
+    latlong: 52.16157,6.41592
+  'Madrid, Spain':
+    description: >
+        I'm in Madrid quite often for work-related things, but
+        spontanous key signing meetups won't work in most cases.
     latlong: 40.41350,-3.77930
 name: Heiko Stübner
