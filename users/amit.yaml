@@ -1,0 +1,7 @@
+name: 'Amit Shah'
+email: 'amit@kernel.org'
+key: '854083B6'
+locations:
+  'Pune':
+    latlong: '18.51942,73.85541'
+    description: 'Can sign keys in the Pune area.'
