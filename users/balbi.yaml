@@ -1,7 +1,7 @@
-email: balbif@gmail.com
+email: balbi@kernel.org
 key: 35CAA444
 locations:
   Default Place:
-    description: ''
-    latlong: 33.00636,-96.70715
+    description: 'This is where I live.'
+    latlong: 60.1666277,24.9435079
 name: Felipe Balbi
