@@ -19,6 +19,9 @@ if __name__ == '__main__':
     parser.add_argument('-f', dest='filepattern', action='store', required=True,
                         default='users/*.yaml',
                         help='Pattern of YAML files to process')
+    parser.add_argument('-r', dest='privround', action='store_true',
+                        default=False,
+                        help='Round coordinates to two decimal points for privacy')
     parser.add_argument('-o', dest='outfile', action='store', required=True,
                         default='www/developers.kml',
                         help='Where to output the resulting KML file')
@@ -73,12 +76,14 @@ if __name__ == '__main__':
                     if len(latlong) < 2:
                         raise ValueError('Missing comma')
 
-                    # For privacy reasons, we always round to the last 2 digits only
-                    lat = round(float(latlong[0].strip()), 2)
-                    lon = round(float(latlong[1].strip()), 2)
-
                     # Bizarrely, KML wants longitude first
-                    coords = '%.2f,%.2f' % (lon, lat)
+                    roundlevel = 6
+                    if args.privround:
+                        roundlevel = 2
+
+                    lat = round(float(latlong[0].strip()), roundlevel)
+                    lon = round(float(latlong[1].strip()), roundlevel)
+                    coords = '%.6f,%.6f' % (lon, lat)
 
                 except ValueError:
                     print('Invalid coordinates for location "%s" in file %s' % (place, filename))
