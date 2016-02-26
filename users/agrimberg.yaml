@@ -1,7 +1,9 @@
-email: agrimberg@linuxfoundaiton.org
+name: Andrew Grimberg
+email: agrimberg@linuxfoundation.org
 key: 03A9DA1F
 locations:
   Tacoma, WA:
-    description: ''
-    latlong: 47.23262,-122.44812
-name: Andrew Grimberg
+    latlong: 47.2495798,-122.4398745
+    description: >
+      I work from home, but if I can easily make a trip into downtown
+      for keysigning. Just give me a couple of days notice.
