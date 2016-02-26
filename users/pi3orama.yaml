@@ -1,0 +1,8 @@
+name: 'Wang Nan'
+email: 'wangnan0@huawei.com'
+key: '45D0B598'
+
+locations:
+  'Beijing':
+    latlong: '40.0517006,116.3000906'
+    description: 'My work place'
