@@ -1,7 +1,10 @@
 email: james.hogan@imgtec.com
 key: 981DCA52
 locations:
-  Default Place:
-    description: York (home) or Leeds (work), UK
-    latlong: 53.96901,-1.09863
+  'Redruth':
+    description: I work from home near Redruth.
+    latlong: 50.2336,-5.2240
+  'Leeds':
+    description: I visit Leeds roughly once a month.
+    latlong: 53.79453,-1.54682
 name: James Hogan
