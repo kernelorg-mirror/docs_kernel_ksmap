@@ -1,7 +1,12 @@
 email: apw@canonical.com
+name: Andy Whitcroft
 key: CB88B08B
 locations:
-  Blue Fin Building, London, UK:
-    description: ''
-    latlong: 51.50626,-0.09991
-name: Andy Whitcroft
+  Dorking, Surrey, UK:
+    latlong: 51.23157,-0.33275
+    description: I am found near Dorking the the majority of the time.
+  Hammersmith, London, UK:
+    latlong: 51.49206,-0.22364
+    description: >
+      I am commonly found in Hammersmith a couple of times a month and could
+      meet there or perhaps more centally.
