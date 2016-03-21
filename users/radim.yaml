@@ -1,0 +1,9 @@
+name: 'Radim Krčmář'
+email: 'radim@kernel.org'
+key: '2FA29DB8'
+locations:
+ 'Brno':
+  latlong: '49.2226846,16.5846348'
+ 'Ostrava':
+  latlong: '49.8420713,18.30778'
+  description: 'On some weekends.  Please plan at least two weeks in advance.'
