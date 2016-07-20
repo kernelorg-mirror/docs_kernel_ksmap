@@ -1,0 +1,10 @@
+# A little about me
+name: 'Kieran Bingham'
+email: 'kbingham@kernel.org'
+key: '831DB2B1'
+
+# Where to find me
+locations:
+  Bristol:
+    latlong: 51.45234085,-2.59785937578329
+    description: 'Happy to meet in Central Bristol'
