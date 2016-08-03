@@ -1,7 +1,7 @@
 email: greg@kroah.com
 key: 6092693E
 locations:
-  Seattle, WA:
+  Paris, France:
     description: ''
-    latlong: 47.668911, -122.352781
+    latlong: 48.844475, 2.349413
 name: Greg Kroah-Hartman
