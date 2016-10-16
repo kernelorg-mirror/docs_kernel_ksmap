@@ -6,5 +6,9 @@ locations:
     # The names of the cities are purely for your reference.
     'Warsaw, Poland':
         latlong: '52.2307913,21.0107418'
-        description: My current permanent place of residence. Always happy to meet for a beer/key signing.
+        description: My hometown which I visit occasionally.
+
+    'Petah Tikva, Israel':
+        latlong: '32.087624,34.862712'
+        description: My current place of residence. Always happy to meet for a beer/key signing.
 
