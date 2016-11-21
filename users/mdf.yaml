@@ -1,0 +1,7 @@
+name: 'Moritz Fischer'
+email: 'mdf@kernel.org'
+key: '730462CC'
+locations:
+    'National Instruments, Santa Clara, CA':
+        latlong: '37.3978845,-121.9850003'
+        description: Work
