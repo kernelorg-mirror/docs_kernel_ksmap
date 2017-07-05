@@ -1,0 +1,7 @@
+name: 'Josh Poimboeuf'
+email: 'jpoimboe@redhat.com'
+key: '43932B05'
+locations:
+    'Paducah, KY':
+        latlong: '37.0833893,-88.6000478'
+        description: ''
