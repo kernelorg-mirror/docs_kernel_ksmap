@@ -1,0 +1,10 @@
+email: luisbg@kernel.org
+key: 873B518D
+locations:
+  London (SW11), United Kingdom:
+    description: 'Available in South-West London during evenings and weekends.'
+    latlong: 51.4820307,-0.144493073223784
+  London (E1), United Kingdom:
+    description: 'Available in East London during weekdays.'
+    latlong: 51.5243661,-0.0717267856337613
+name: Luis de Bethencourt
