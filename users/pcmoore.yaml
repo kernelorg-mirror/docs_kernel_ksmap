@@ -1,0 +1,18 @@
+# NOTE: template format taken from sample.yaml
+
+# The name becomes the title of the placemark.
+name: 'Paul Moore'
+
+# You do not have to list your kernel.org address, and you may also use
+# anti-spam obfuscation techniques if you so desire.
+email: 'paul@paul-moore.com'
+
+# List the PGP key that you use for kernel.org purposes (the one that
+# carries signatures from other kernel developers). We will link to the
+# key stats page, and may eventually provide our own keystats info.
+key: '55E45A5AE8CA7C8A'
+
+# You may list as many locations as you like.
+locations:
+    'Melrose, MA':
+        latlong: '42.4564323,-71.064182'
