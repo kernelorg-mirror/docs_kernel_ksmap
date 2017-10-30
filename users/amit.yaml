@@ -2,6 +2,13 @@ name: 'Amit Shah'
 email: 'amit@kernel.org'
 key: '854083B6'
 locations:
+  'Dresden':
+    latlong: '51.0493286,13.7381437'
+    description: >
+        Am available in Dresden for signing.
+
   'Pune':
     latlong: '18.51942,73.85541'
-    description: 'Can sign keys in the Pune area.'
+    description: >
+        I sometimes visit the Pune area in India.  I don't currently stay
+        there.
