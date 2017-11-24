@@ -1,0 +1,21 @@
+# The name becomes the title of the placemark.
+name: 'Mattias Brugger'
+
+# You do not have to list your kernel.org address, and you may also use
+# anti-spam obfuscation techniques if you so desire.
+email: 'matthias.bgg@gmail.com'
+
+# List the PGP key that you use for kernel.org purposes (the one that
+# carries signatures from other kernel developers). We will link to the
+# key stats page, and may eventually provide our own keystats info.
+key: '561302F1'
+
+# You may list as many locations as you like.
+locations:
+    # The names of the cities are purely for your reference.
+    'Barcelona':
+        latlong: '41.3828939,2.1774322'
+        # Using > like this lets you write multiline entries
+        description: >
+            If you want me to sing your key, just let me know and we can meet.
+
