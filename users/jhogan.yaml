@@ -1,10 +1,7 @@
-email: james.hogan@imgtec.com
-key: 981DCA52
+email: jhogan@kernel.org
+key: 9691CFAED3A4DC8623C4D33A774CE9C0981DCA52
 locations:
   'Redruth':
-    description: I work from home near Redruth.
+    description: I live near Redruth.
     latlong: 50.2336,-5.2240
-  'Leeds':
-    description: I visit Leeds roughly once a month.
-    latlong: 53.79453,-1.54682
 name: James Hogan
