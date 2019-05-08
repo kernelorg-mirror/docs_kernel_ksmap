@@ -1,7 +1,7 @@
 email: jgg@kernel.org
 key: A5F46BDD553C74FA
 locations:
-  'Edmonton, AB, Canada':
+  'Halifax, NS, Canada':
     description: ''
-    latlong: 53.53,-113.50
+    latlong: 44.64,-64.57
 name: Jason Gunthorpe
