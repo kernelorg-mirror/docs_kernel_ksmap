@@ -1,0 +1,22 @@
+# The name becomes the title of the placemark.
+name: 'Daniel Lezcano'
+
+# You do not have to list your kernel.org address, and you may also use
+# anti-spam obfuscation techniques if you so desire.
+email: 'daniel.lezcano@kernel.org'
+
+# List the PGP key that you use for kernel.org purposes (the one that
+# carries signatures from other kernel developers). We will link to the
+# key stats page, and may eventually provide our own keystats info.
+key: '71675527'
+
+# You may list as many locations as you like.
+locations:
+    # The names of the cities are purely for your reference.
+    'Salles sur Garonne':
+        latlong: '43.273,1.17968'
+        # Using > like this lets you write multiline entries
+        description: >
+            I work from home, but if necessary I can easily make a trip
+            downtown for keysigning. Just give me a couple of days of advance
+            notice.
