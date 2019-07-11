@@ -1,4 +1,4 @@
-#!/usr/bin/env python2
+#!/usr/bin/env python
 
 import os
 import sys
@@ -15,13 +15,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(
         formatter_class=argparse.ArgumentDefaultsHelpFormatter
     )
-    parser.add_argument('-f', dest='filepattern', action='store', required=True,
+    parser.add_argument('-f', dest='filepattern', action='store',
                         default='users/*.yaml',
                         help='Pattern of YAML files to process')
     parser.add_argument('-r', dest='privround', action='store_true',
                         default=False,
                         help='Round coordinates to two decimal points for privacy')
-    parser.add_argument('-o', dest='outfile', action='store', required=True,
+    parser.add_argument('-o', dest='outfile', action='store',
                         default='www/developers.kml',
                         help='Where to output the resulting KML file')
     parser.add_argument('-d', dest='dryrun', action='store_true',
