@@ -5,7 +5,6 @@ import sys
 import glob
 import yaml
 import argparse
-import codecs
 import datetime
 import hashlib
 from fcntl import lockf, LOCK_EX, LOCK_NB
@@ -97,7 +96,10 @@ if __name__ == '__main__':
                 el_coordinates = SubElement(el_point, 'coordinates')
                 el_coordinates.text = coords
 
-                libavhash = hashlib.md5(ydata['email'].strip().lower()).hexdigest()
+                email = ydata['email'].strip().lower()
+                if hasattr(email, 'encode'):
+                    email = email.encode('ascii')
+                libavhash = hashlib.md5(email).hexdigest()
 
                 desc = '''
                     <div style="min-width: 250pt">
@@ -120,11 +122,11 @@ if __name__ == '__main__':
                 el_description = SubElement(el_placemark, 'description')
                 el_description.text = CDATA(desc)
 
-    kml_data = tostring(el_kml, pretty_print=True)
+    kml_data = tostring(el_kml, pretty_print=True, encoding='utf-8')
 
     if args.dryrun:
         print(kml_data)
         sys.exit(0)
 
-    with codecs.open(args.outfile, 'w', 'utf-8') as tfile:
+    with open(args.outfile, 'wb') as tfile:
         tfile.write(kml_data)
