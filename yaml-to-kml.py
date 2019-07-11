@@ -48,7 +48,7 @@ if __name__ == '__main__':
     for filename in glob.glob(args.filepattern):
         with open(filename) as data_file:
             try:
-                ydata = yaml.load(data_file)
+                ydata = yaml.load(data_file, Loader=yaml.FullLoader)
             except yaml.ParserError as ex:
                 print('Error parsing yaml in %s' % filename)
                 print(ex)
