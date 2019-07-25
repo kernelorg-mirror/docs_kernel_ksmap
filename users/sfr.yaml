@@ -1,7 +1,7 @@
 email: sfr@canb.auug.org.au
-key: 45E54C5C29B30839
+key: 5AD24211C060D1C8
 locations:
   Canberra, ACT, Australia:
-    description: ''
-    latlong: -35.3123242,149.1310143
+    description: 'linux-next maintainer'
+    latlong: -35.312727, 149.130231
 name: Stephen Rothwell
