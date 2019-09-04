@@ -1,0 +1,21 @@
+name: Paul Burton
+email: paulburton@kernel.org
+key: 8220D9FA693C1C65
+locations:
+  Campbell:
+    latlong: '37.2862353,-121.944609'
+    description: >
+      I work in the Wave Computing office next to the water tower, and can meet
+      anywhere nearby; email me to arrange something.
+
+  Edlington:
+    latlong: '53.47335855,-1.18779114242173'
+    description: >
+      I visit family in Edlington/Doncaster a couple times a year; we may be
+      able to arrange something if you don't need to get it done quickly!
+
+  Antrim:
+    latlong: '54.715139,-6.2192038'
+    description: >
+      I visit family in Antrim a couple times a year; we may be able to arrange
+      something if you don't need to get it done quickly!
