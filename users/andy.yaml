@@ -1,0 +1,7 @@
+email: andy@kernel.org
+key: 993DFFF377394B2D
+locations:
+  Default Place:
+    description: 'This is where I live.'
+    latlong: 60.2051454,24.6569676
+name: Andy Shevchenko
