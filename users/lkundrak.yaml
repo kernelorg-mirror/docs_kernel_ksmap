@@ -1,0 +1,12 @@
+# Check my validity with:
+# perl -MYAML -MData::Dumper -e 'print Dumper YAML::LoadFile (shift)' users/lkundrak.yaml
+
+name: Lubomir Rintel
+email: lkundrak@kernel.org
+key: 89A2DA5AF73D5E3D
+locations:
+        'Brno, Czech Republic':
+                description: >
+                        Join me in Mydlo Bar for drinks,
+                        substance abuse and key signing.
+                latlong: 49.20192,16.61515
