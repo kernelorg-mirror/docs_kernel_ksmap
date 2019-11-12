@@ -1,7 +1,7 @@
 email: greg@kroah.com
 key: 6092693E
 locations:
-  Paris, France:
+  'Den Haag, Netherlands':
     description: ''
-    latlong: 48.844475, 2.349413
+    latlong: 52.08243, 4.29461
 name: Greg Kroah-Hartman
