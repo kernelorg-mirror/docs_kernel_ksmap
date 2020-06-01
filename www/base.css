@@ -9,3 +9,19 @@ body {
     margin: 0px;
     padding: 0px;
 }
+
+.devpop {
+    min-width: 250pt;
+}
+
+.devimg {
+    float: left;
+    margin: 0pt 3pt 5pt 0pt;
+    border: 1px solid black;
+    width: 64px;
+    height:64px;
+}
+
+.devclear {
+    clear: both;
+}

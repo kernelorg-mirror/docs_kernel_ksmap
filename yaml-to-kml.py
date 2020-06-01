@@ -102,9 +102,8 @@ if __name__ == '__main__':
                 libavhash = hashlib.md5(email).hexdigest()
 
                 desc = '''
-                    <div style="min-width: 250pt">
-                    <img style="float:left;margin:0 3pt 5pt 0;border:1px solid black;width:64;height:64"
-                    src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>
+                    <div class="devpop">
+                    <img class="devimg" src="https://seccdn.libravatar.org/avatar/%s?s=64&amp;d=retro"/>
                     <p><b>Contact:</b>&nbsp;<a href="mailto:%s">%s</a>
                     ''' % (libavhash, ydata['email'], ydata['email'])
 
@@ -112,7 +111,7 @@ if __name__ == '__main__':
                     desc += '''<br/>
                     <b>Key stats:</b>&nbsp;<a href="http://pgp.cs.uu.nl/stats/%s.html">%s</a>
                     ''' % (ydata['key'], ydata['key'])
-                desc += '</p><p style="clear:both">'
+                desc += '</p><p class="devclear">'
 
                 if 'description' in location.keys():
                     desc += location['description'].strip()
