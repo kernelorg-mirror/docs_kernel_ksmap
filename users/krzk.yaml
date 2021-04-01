@@ -4,11 +4,7 @@ key: '1B93437D3B41629B'
 
 locations:
     # The names of the cities are purely for your reference.
-    'Warsaw, Poland':
-        latlong: '52.2307913,21.0107418'
-        description: My hometown which I visit occasionally.
-
-    'Zurich, Switzerland':
-        latlong: '47.3723957,8.5423216'
+    'Siebnen, Switzerland':
+        latlong: '47.1744147,8.8971458'
         description: My current place of residence. Always happy to meet for a beer/key signing.
 
