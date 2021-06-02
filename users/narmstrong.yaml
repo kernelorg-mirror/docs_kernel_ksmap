@@ -1,0 +1,6 @@
+name: 'Neil Armstrong'
+email: 'narmstrong@kernel.org'
+key: 'A4CFF8AE'
+locations:
+    'Biot, France':
+        latlong: '43.6280001,7.0966644'
