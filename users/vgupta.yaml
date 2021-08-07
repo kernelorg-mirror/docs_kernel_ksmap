@@ -1,7 +1,7 @@
 name: Vineet Gupta
-email: vgupta@synopsys.com
+email: vgupta@kernel.org
 key: E28AC25E
 locations:
-  Raipur, Chhattisgarh, India:
+  Fremont, California, USA:
     description: 'ARC architecture Maintainer'
-    latlong: 21.24698,81.63965
+    latlong: 37.39534682979922, -122.0498954438859
