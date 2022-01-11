@@ -1,7 +1,7 @@
-email: marc.zyngier@arm.com
+email: maz@kernel.org
 key: D13D7A43
 locations:
-  Cambridge, CB1 9NJ, UK:
+  Cambridge, CB1 2LL, UK:
     description: ''
     latlong: 52.23453,0.07690
 name: Marc Zyngier
