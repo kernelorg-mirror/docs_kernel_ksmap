@@ -2,9 +2,6 @@ name: 'SeongJae Park'
 email: 'sj@kernel.org'
 key: '4040912F'
 locations:
-    Dresden:
-        latlong: 51.0493286,13.7381437
-        description: >
-            I work from home, but if necessary I can easily make a trip
-            downtown for keysigning. Just give me a couple of days of advance
-            notice.
+    Seattle, WA:
+        latlong: 47.6038321,-122.3300624
+        description: ''
