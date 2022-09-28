@@ -3,7 +3,7 @@ email: 'bleung@chromium.org'
 key: '17212997986C5765'
 
 locations:
-    'Mountain View, CA, USA':
-        latlong: '37.417399,-122.084109'
-        description: 'Google 1600 - Office'
+    'San Jose, CA, USA':
+        latlong: '37.411993,-121.953820'
+        description: 'Google Tasman 2 - Office'
 
