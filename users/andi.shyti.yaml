@@ -1,0 +1,15 @@
+name: 'Andi Shyti'
+email: 'andi.shyti@kernel.org'
+key: '0BAA159BA80750A9'
+
+locations:
+    'Vorderthal, Switzerland':
+        latlong: '47.1220234,8.9008631'
+        description: >
+            Feel free to ring the bell if you happen to
+            stumble upon this little town
+
+    'Milan, Italy':
+        latlong: '45.4568559,9.1423951'
+        description: >
+            Very likely to find me here, always ready for a good beer
