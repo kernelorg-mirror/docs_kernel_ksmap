@@ -4,7 +4,7 @@ key: '1B93437D3B41629B'
 
 locations:
     # The names of the cities are purely for your reference.
-    'Lachen, Switzerland':
-        latlong: '47.1923827,8.8523833'
+    'Zurich, Switzerland':
+        latlong: '47.3723957,8.5423216'
         description: My current place of residence. Always happy to meet for a beer/key signing.
 
