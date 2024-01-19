@@ -1,0 +1,9 @@
+name: 'Geliang Tang'
+email: 'geliang@kernel.org'
+key: '318AA829'
+
+locations:
+    'Beijing, China':
+        latlong: '39.9859,116.3281'
+        description: >
+            'Kylin Software'
