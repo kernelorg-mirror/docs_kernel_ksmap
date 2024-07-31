@@ -8,7 +8,7 @@ email: 'chunkuang.hu@kernel.org'
 # List the PGP key that you use for kernel.org purposes (the one that
 # carries signatures from other kernel developers). We will link to the
 # key stats page, and may eventually provide our own keystats info.
-key: 'c9594e24'
+key: 'E1CA73A3C9594E24'
 
 # You may list as many locations as you like.
 locations:

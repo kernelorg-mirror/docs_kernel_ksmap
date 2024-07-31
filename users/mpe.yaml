@@ -1,6 +1,6 @@
 name: 'Michael Ellerman'
 email: 'mpe at ellerman.id.au'
-key: '2451 AD08 F0AD 8701 2FD9 8FDB 51EB EA3C C8E1 A580'
+key: '51EBEA3CC8E1A580'
 locations:
   'Canberra, ACT, Australia':
     description: 'powerpc maintainer'

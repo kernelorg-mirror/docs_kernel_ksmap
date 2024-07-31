@@ -109,7 +109,7 @@ if __name__ == '__main__':
 
                 if 'key' in ydata.keys():
                     desc += '''<br/>
-                    <b>Key stats:</b>&nbsp;<a href="http://pgp.cs.uu.nl/stats/%s.html">%s</a>
+                    <b>Key stats:</b>&nbsp;<a href="https://git.kernel.org/pub/scm/docs/kernel/pgpkeys.git/plain/graphs/%s.svg">%s</a>
                     ''' % (ydata['key'], ydata['key'])
                 desc += '</p><p class="devclear">'
 
