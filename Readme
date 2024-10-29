@@ -42,8 +42,7 @@ You might need to temporarily change the security.fileuri.strict_origin_policy
 accessing local resources in page directory.  Disable the setting after tests.
 
 If all looks good, you need to push this information back into the kernel.org
-repository.  Once we have collected enough initial data, we will integrate the
-map into the main kernel.org website.
+repository.
 
 [0] http://leafletjs.com/
 [1] http://www.openstreetmap.org/
