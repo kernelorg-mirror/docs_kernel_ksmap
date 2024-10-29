@@ -28,9 +28,9 @@ locations:
             to catch me there, as my schedule is entirely unpredictable.
 
      # The script should be entirely UTF-8 friendly
-    'Суздаль':
-        latlong: '56.4193908,40.4487893'
+    'Montréal':
+        latlong: '45.5228918,-73.5952309'
         description: >
-            I am never actually in Suzdal. I just like the name. Я ни разу не
-            был в Суздале. Мне просто нравится имя города.
+            Je suis souvent trouvé chez Fairmount Bagel, le meilleur bagel au
+            monde.
 
