@@ -1,0 +1,7 @@
+name: 'Marek Behún'
+email: 'kabel@kernel.org'
+key: '26BCFA05FCF60E4C'
+locations:
+    'Prague, Czech Republic':
+        latlong: '50.0791063,14.4513794'
+        description: 'I can mostly be found here.'
