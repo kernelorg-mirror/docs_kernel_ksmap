@@ -1,20 +1,7 @@
-name: 'Ido Rosen'
-email: 'ido@kernel.org'
-key: 'A669D0002389BB21'
+name: Ido Rosen
+email: ido@kernel.org
+key: A669D0002389BB21
 locations:
-    'Vallejo, CA':
-        description: >
-            I work from home, but I'm happy to meet in Vallejo or a nearby town for keysigning.  Weekends are best for me.  Email me to schedule.
-        latlong: '38.1041,-122.2566'
-    'San Francisco, CA':
-        latlong: '37.7749,-122.4194'
-        description: >
-            I'm occasionally in San Francisco. If you're okay with a week or two of latency, we can coordinate a time. Otherwise, catch me closer to Vallejo.
-    'Berkeley, CA':
-        latlong: '37.8715,-122.2730'
-        description: >
-            I'm occasionally in Berkeley.  If you're okay with a week or two of latency, we can coordinate a time. Otherwise, catch me closer to Vallejo.
-    'Bergen County, NJ':
-        latlong: '40.8517,-73.9530'
-        description: >
-            I am occasionally in the Bergen County, NJ area (or NYC), but my schedule is unpredictable.
+    'Palo Alto, CA':
+        description: ''
+        latlong: '37.4443293,-122.1598465'
