@@ -2,6 +2,5 @@ email: maz@kernel.org
 key: 23D0D0BAD13D7A43
 locations:
   Cambridge, CB1 2LL, UK:
-    description: ''
-    latlong: 52.23453,0.07690
+    latlong: 52.2027,0.1394
 name: Marc Zyngier
