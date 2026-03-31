@@ -2,6 +2,6 @@ name: 'SeongJae Park'
 email: 'sj@kernel.org'
 key: '8BC68E994040912F'
 locations:
-    Seattle, WA:
-        latlong: 47.6038321,-122.3300624
+    San Francisco, CA:
+        latlong: 37.7879363,-122.4075201
         description: ''
