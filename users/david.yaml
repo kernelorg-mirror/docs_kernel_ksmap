@@ -1,0 +1,12 @@
+name: 'David Hildenbrand'
+email: 'david@kernel.org'
+key: '4DDE10F700FF835A'
+locations:
+    'Dillingen an der Donau':
+        latlong: '48.577185,10.4943532'
+
+    'München':
+        latlong: '48.1371079,11.5753822'
+        description: >
+          I primarily work from home, but come to the Munich area to
+          attend the office or visit friends at least twice a month.
