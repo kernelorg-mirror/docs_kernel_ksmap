@@ -3,5 +3,7 @@ key: 0312492D661EC3B8
 locations:
   Wadalba, NSW, Australia:
     latlong: -33.2733333,151.4677778
-    description: 'I work from home, I can meet you at any pub/cafe on the coast for keysigning (if its a long way from Wadalba then its your shout).'
+    description:
+      I work from home, I can meet you at any pub/cafe on the coast for
+      keysigning (if its a long way from Wadalba then its your shout).
 name: Tobin C. Harding

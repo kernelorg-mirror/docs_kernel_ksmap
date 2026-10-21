@@ -2,9 +2,8 @@ email: vkoul@kernel.org
 key: '7C14070F25238347'
 locations:
   Bangalore:
-    description: 'I can sign keys in Bangalore area. Can arrange for key-signing parties
-      as well..
-
-      '
+    description:
+      I can sign keys in Bangalore area. Can arrange for key-signing parties as
+      well..
     latlong: 12.92568,77.68433
 name: Vinod Koul

@@ -6,5 +6,6 @@ locations:
     # The names of the cities are purely for your reference.
     'Zurich, Switzerland':
         latlong: '47.3723957,8.5423216'
-        description: My current place of residence. Always happy to meet for a beer/key signing.
-
+        description:
+            My current place of residence. Always happy to meet for a beer/key
+            signing.

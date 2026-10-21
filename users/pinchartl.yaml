@@ -3,8 +3,10 @@ email: laurent.pinchart@ideasonboard.com
 key: F045C2B96991256E
 locations:
   'Helsinki, Finland':
-    description: "My home town, happy to meet there with a few days' notice."
+    description:
+      "My home town, happy to meet there with a few days' notice."
     latlong: 60.1666277,24.9435079
   'Mons, Belgium':
-    description: 'Visiting from time to time, requires booking an appointement in advance'
+    description:
+      'Visiting from time to time, requires booking an appointement in advance'
     latlong: 50.4549568,3.951958

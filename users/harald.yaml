@@ -17,4 +17,4 @@ locations:
         latlong: '48.15500,11.54183'
         # Using > like this lets you write multiline entries
         description: >
-            .     
+            .
